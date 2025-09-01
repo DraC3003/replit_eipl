@@ -1,0 +1,348 @@
+/* IMDb-inspired dark theme */
+.patient-list,
+.patient-list-header,
+.patient-grid,
+.patient-card,
+.patient-details,
+.detail-item,
+.label,
+.value,
+.patient-header,
+.patient-id {
+  color: #fff !important;
+}
+
+.patient-card {
+  background: #23272f !important;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  border: 1px solid #31343b;
+  margin-bottom: 18px;
+  transition: box-shadow 0.2s, border 0.2s;
+}
+.patient-card:hover {
+  box-shadow: 0 8px 32px rgba(245, 197, 24, 0.15);
+  border-color: #f5c518;
+}
+
+.patient-list-header {
+  color: #f5c518 !important;
+  font-weight: bold;
+}
+
+.pagination-btn {
+  background: #f5c518;
+  color: #18191a;
+  font-weight: 600;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.pagination-btn:disabled {
+  background: #31343b;
+  color: #888;
+  cursor: not-allowed;
+}
+/* Pagination Controls */
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 0 0;
+}
+.pagination-btn {
+  background: #3182ce;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.pagination-btn:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
+.pagination-page-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1rem;
+}
+.pagination-input {
+  width: 48px;
+  padding: 4px 6px;
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.patient-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.patient-list-header h2 {
+  margin: 0;
+  color: #2c5282;
+  font-size: 2rem;
+}
+
+.btn-add-patient {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.2s, transform 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.btn-add-patient:hover {
+  background: #2f855a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.patient-list h3 {
+  color: #4a5568;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.patient-details {
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  padding: 4px 0;
+  max-width: 400px;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    max-width: 100%;
+  }
+  .label,
+  .value {
+    font-size: 1.05rem;
+  }
+}
+
+.label {
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.1rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+  margin-bottom: 0;
+}
+
+.value {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.13rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
+  margin-bottom: 0;
+  word-break: break-all;
+}
+
+.patient-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primary {
+  background: #3182ce;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  background: #2c5282;
+}
+
+.btn-secondary {
+  background: #edf2f7;
+  color: #4a5568;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  flex: 1;
+}
+
+.btn-secondary:hover {
+  background: #e2e8f0;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2rem;
+  color: #4a5568;
+}
+
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #e53e3e;
+  background: #fed7d7;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.no-patients {
+  text-align: center;
+  padding: 40px;
+  color: #4a5568;
+  background: #f7fafc;
+  border-radius: 8px;
+  border: 2px dashed #cbd5e0;
+}
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-add-test-result {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.2s, transform 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-add-test-result:hover {
+  background: #2f855a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-test-result {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  flex: 1;
+}
+
+.btn-test-result:hover {
+  background: #2f855a;
+}
+
+.patient-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.patient-actions .btn-primary,
+.patient-actions .btn-test-result,
+.patient-actions .btn-secondary {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px 8px;
+}
+.btn-search-patient {
+  background: #805ad5;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background-color 0.2s, transform 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-search-patient:hover {
+  background: #6b46c1;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive design for all screen sizes */
+@media (max-width: 900px) {
+  .patient-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 12px;
+  }
+  .patient-list-header h2 {
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 600px) {
+  .patient-list {
+    padding: 8px;
+  }
+  .patient-list-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .patient-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .patient-card {
+    padding: 10px;
+  }
+  .patient-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .detail-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .patient-actions {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .btn-add-patient,
+  .btn-add-test-result,
+  .btn-search-patient {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,68 @@
+.features-info {
+  background: #f0f8ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #4169e1;
+}
+
+.features-info h4 {
+  margin: 0 0 10px 0;
+  color: #2d3748;
+}
+
+.features-info ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #4a5568;
+}
+
+.features-info li {
+  margin-bottom: 5px;
+}
+
+.generate-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 18px 35px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  display: block;
+  margin: 20px auto;
+}
+
+.generate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.generate-btn:disabled {
+  background: #cbd5e0;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.color-box.critical-low {
+  background-color: #000080; /* Dark blue */
+}
+
+.color-box.low {
+  background-color: #87ceeb; /* Sky blue */
+}
+
+.color-box.normal {
+  background-color: #90ee90; /* Light green */
+}
+
+.color-box.high {
+  background-color: #ffcccc; /* Light red */
+}
+
+.color-box.critical-high {
+  background-color: #8b0000; /* Dark red/maroon */
+}
